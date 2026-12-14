@@ -260,11 +260,11 @@ consectetur cupidatat. [[MyCode]] ^id-240302-124012
 ```
 
 **Code Files**  
-All Markdown files in the folder `{vault-root}/Codes` are considered code
-files. (The folder is configurable.)
+All Markdown files in the folder `{vault-root}/Codes` are considered Code
+Files. (The folder is configurable.)
 
 When a code is assigned, a link back to the original location in the Data File
-is appended to the code file. The link has the format
+is appended to the Code File. The link has the format
 `[[{filename-datafile}#^{id-of-paragraph}]]`, with the `id` being a timestamp.
 [^1]
 
@@ -396,7 +396,7 @@ career stage: "novice"
 year of experience: 4
 extraction-date: 2024-03-02T12:40:12
 
-Extraction-source: "[[Field notes 3#^id-240302-124012]]"
+extraction-source: "[[Field notes 3#^id-240302-124012]]"
 ---
 
 **Paragraph extracted from:** ![[Field Notes 3#^id-240302-124012]]
@@ -417,8 +417,7 @@ Filepath: ./Extractions/Career Visions/Template.md
 
 occupation:
 career stage:
-
-Year of experience
+years of experience:
 ---
 ```
 
@@ -481,7 +480,7 @@ Please refer to the
 
 #### Open random data files
 Depending on methodological considerations, it can make sense to analyze Data
-files in random order.
+Files in random order.
 
 | Action                       | Description                                                                 |          Sidebar button           | Default hotkey |
 | ---------------------------- | --------------------------------------------------------------------------- | :-------------------------------: | :------------: |
@@ -519,9 +518,9 @@ action in the Obsidian settings under `Hotkeys`.
 ### Plugin-behavior
 The plugin behavior can be customized in the `Quadro` tab of the Obsidian
 settings. Aside from folder locations, there are a few settings which change the
-way codes and extractions are presented. Note that these are not technical or
-personal decisions, but **methodological decisions** as they may change your
-choice of codes and extraction values.
+way codes and extractions are presented. Note that many settings are not 
+technical or personal decisions, but **methodological decisions** as they may 
+change your choice of codes and extraction values.
 
 ## Installation & update
 - **Requirements:** The oldest Obsidian version *Quadro* supports is **1.5.8**.
